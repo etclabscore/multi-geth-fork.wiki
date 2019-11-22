@@ -65,3 +65,4 @@ __Chain spec changes__
 
 - [ ] write a ./cmd/exspec command line toool to convert chain parameter JSON data types
 - [ ] Abstract `params/types/ChainConfig` idea to a `type ChainConfigurator interface`, enabling abstracted and easy x-chain -> y-chain conversion.
+- [ ] Add further support for Parity config features; CHTs, etc.
