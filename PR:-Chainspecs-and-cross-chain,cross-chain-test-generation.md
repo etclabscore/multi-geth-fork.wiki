@@ -42,7 +42,9 @@ Difficulty test output is written in newline-delimited JSON (`.ndjson`) format, 
 
 __Chain spec changes__
 
-- In order to read and act on Parity chainspecs, `params/types/ChainConfig` now use [BlockReward- and DifficultyBombDelay schedules](https://github.com/etclabscore/multi-geth/blob/feat/x-chainspec-types-and-tests/params/types/config.go#L195-L196). 
+- In order to read and act on Parity chainspecs, `params/types/ChainConfig` now use [BlockReward- and DifficultyBombDelay schedules](https://github.com/etclabscore/multi-geth/blob/feat/x-chainspec-types-and-tests/params/types/config.go#L195-L196). This importantly impacts consensus logic.
+  + https://github.com/etclabscore/multi-geth/blob/feat/x-chainspec-types-and-tests/consensus/ethash/consensus.go#L370-L384
+  + https://github.com/etclabscore/multi-geth/blob/feat/x-chainspec-types-and-tests/consensus/ethash/consensus.go#L556
 
 ---
 
