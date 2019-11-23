@@ -46,6 +46,8 @@ __Chain spec changes__
   + https://github.com/etclabscore/multi-geth/blob/feat/x-chainspec-types-and-tests/consensus/ethash/consensus.go#L370-L384
   + https://github.com/etclabscore/multi-geth/blob/feat/x-chainspec-types-and-tests/consensus/ethash/consensus.go#L556
 
+- With https://github.com/etclabscore/multi-geth/pull/64/commits/db4b4b7a439313c8e92e01dcc5d699d4603798cf, type `params/types/ChainConfig` is refactored to use `params/types/goethereum/ChainConfig` as an embedded value. This conceptually aligns the data structures and can simplify chainspec conversions.
+
 ---
 
 ### FIXME
