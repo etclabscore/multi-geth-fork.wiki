@@ -50,7 +50,9 @@ __Chain spec changes__
 
 ### FIXME
 
-- [ ] FIXME: Ensure new `params.[BlockReward|DifficultyBombDelay]Schedule`s' JSON encodings don't break preexisting native genesis configs, eg. read `[Constantinople|EIP1234]Block` -> new supported map types. These values either need to be set when an external chainconfig is read in, or as a constructor-like method for `ChainConfig{}`.
+- [x] FIXME: Ensure new `params.[BlockReward|DifficultyBombDelay]Schedule`s' JSON encodings don't break preexisting native genesis configs, eg. read `[Constantinople|EIP1234]Block` -> new supported map types. These values either need to be set when an external chainconfig is read in, or as a constructor-like method for `ChainConfig{}`.
+  + https://github.com/etclabscore/multi-geth/pull/64/commits/5360d08d7d21d489f4061a4dd5521b09f7af757b
+  + https://github.com/etclabscore/multi-geth/pull/64/commits/dabce5a51a2bf31f06aff92e2ae5e198f904f796
 - [ ] Fix .gitmodules to use a real remote (need to decide ethereum/ or xxx/) https://github.com/etclabscore/multi-geth/blob/feat/x-chainspec-types-and-tests/.gitmodules#L3
 - [ ] Update README.md with relevant changes, reflecting both alterations and additions.
 
