@@ -98,4 +98,37 @@ With this I hope to make a go-ethereum implementation that is a tool _for the_ d
   + or see if they'll take a PR upstream,
   + or un-include the generated tests and remove the associated tooling and test runners.
 
- 
+- [ ] Implement Aleth data type Configurator 
+- [ ] Implement PyEthereum data type Configurator
+- [ ] Design and implement some global idea of Configuration default availability. This pattern (below) is not good. It should be some kind of iteration of a canonical set.
+
+```go
+func dataDirPathForCtxChainConfig(ctx *cli.Context, baseDataDirPath string) string {
+	switch {
+	case ctx.GlobalBool(TestnetFlag.Name):
+		return filepath.Join(baseDataDirPath, "testnet")
+	case ctx.GlobalBool(ClassicFlag.Name):
+		return filepath.Join(baseDataDirPath, "classic")
+	case ctx.GlobalBool(MordorFlag.Name):
+		return filepath.Join(baseDataDirPath, "mordor")
+	case ctx.GlobalBool(SocialFlag.Name):
+		return filepath.Join(baseDataDirPath, "social")
+	case ctx.GlobalBool(MixFlag.Name):
+		return filepath.Join(baseDataDirPath, "mix")
+	case ctx.GlobalBool(EthersocialFlag.Name):
+		return filepath.Join(baseDataDirPath, "ethersocial")
+	case ctx.GlobalBool(MusicoinFlag.Name):
+		return filepath.Join(baseDataDirPath, "musicoin")
+	case ctx.GlobalBool(RinkebyFlag.Name):
+		return filepath.Join(baseDataDirPath, "rinkeby")
+	case ctx.GlobalBool(KottiFlag.Name):
+		return filepath.Join(baseDataDirPath, "kotti")
+	case ctx.GlobalBool(GoerliFlag.Name):
+		return filepath.Join(baseDataDirPath, "goerli")
+	}
+	return baseDataDirPath
+}
+```
+
+- [ ] Implement an flag for passing a Configurator value
+- [ ] Implement `echainspec` tool for working with chainspec values (conversion, validation, enumeration, identies)
