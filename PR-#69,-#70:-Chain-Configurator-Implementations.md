@@ -130,5 +130,6 @@ func dataDirPathForCtxChainConfig(ctx *cli.Context, baseDataDirPath string) stri
 }
 ```
 
-- [ ] Implement an flag for passing a Configurator value
+- [ ] Implement an flag for passing a runtime Configurator value (ie read this JSON config file and run geth using it)
 - [ ] Implement `echainspec` tool for working with chainspec values (conversion, validation, enumeration, identies)
+- [ ] Implement JSON files as canonical definitions for default chain configs
